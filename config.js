@@ -7,7 +7,7 @@ window.APP_CONFIG = {
   messagingSenderId: "629212185286",
   appId: "1:629212185286:web:1b97b5507a9818f042cdc7",
   /* reCAPTCHA Enterprise site key for App Check. Google's AI refuses requests until this is filled in. */
-  appCheckKey: "",
+  appCheckKey: "6Lc8yVEuAAAAABsLT2-K43CFvEoI26Eece6Pu-C4",
   /* The better model has a small free daily limit, the light one a larger limit. */
   models: { best: "gemini-3.8-flash", light: "gemini-3.5-flash-lite" }
 };
