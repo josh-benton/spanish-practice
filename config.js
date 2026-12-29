@@ -10,6 +10,6 @@ window.APP_CONFIG = {
   appCheckKey: "6Lc8yVEuAAAAABsLT2-K43CFvEoI26Eece6Pu-C4",
   /* The better model has a small free daily limit, the light one a larger limit. */
   models: { best: "gemini-3.6-flash", light: "gemini-3.5-flash-lite" },
-  /* Colombian speech. "co" is the name of a voice from Google's voice library. */
-  voice: { co: "Kore", models: ["gemini-3.8-flash-lite-tts", "gemini-3.8-flash-tts"] }
+  /* Natural speech: names of voices from Google's voice library, and models that each have a free daily limit. */
+  voice: { co: "Kore", mx: "Sulafat", models: ["gemini-3.8-flash-lite-tts", "gemini-3.8-flash-tts", "gemini-3.1-flash-tts-preview"] }
 };
